@@ -3,8 +3,8 @@ package moviemanagement;
 import java.util.Scanner;
 
 public class AdminLogin {
-    private final String validUsername = "Surrya";
-    private final String validPassword = "Surrya2315";
+    private final String validUsername = "Viswa";
+    private final String validPassword = "Viswa2315";
 
     public boolean login() {
         Scanner sc = new Scanner(System.in);
@@ -22,4 +22,5 @@ public class AdminLogin {
             return false;
         }
     }
+
 }
